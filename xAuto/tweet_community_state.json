@@ -1,0 +1,32 @@
+{
+  "communities": [
+    {
+      "name": "Kaito Yappers",
+      "url": "https://x.com/i/communities/1729387268199330128",
+      "category": "growth",
+      "added_date": "2025-08-07"
+    },
+    {
+      "name": "qefwefw",
+      "url": "efgwergfw",
+      "category": "growth",
+      "added_date": "2025-08-07"
+    },
+    {
+      "name": "wtw",
+      "url": "fefef",
+      "category": "growth",
+      "added_date": "2025-08-07"
+    }
+  ],
+  "style": "growth_focus",
+  "mode": "infinite",
+  "limited_posts": "10",
+  "min_interval": "30",
+  "max_interval": "120",
+  "auto_variations": true,
+  "current_tweet": "",
+  "templates": [],
+  "tweet_content": "",
+  "selected_accounts": []
+}
